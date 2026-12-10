@@ -1,0 +1,21 @@
+# Dependencias
+node_modules/
+
+# Archivos de entorno
+.env
+
+# Base de datos SQLite y archivos temporales
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+test.sqlite
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
